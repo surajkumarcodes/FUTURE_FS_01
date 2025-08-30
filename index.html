@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <!-- 🔑 SEO Meta Tags -->
+  <title>Suraj Portfolio | Full Stack Developer</title>
+  <meta name="description" content="Suraj's personal portfolio website showcasing skills, projects, achievements, and contact information. Full Stack Developer with experience in Node.js, MongoDB, and Web Development.">
+  <meta name="keywords" content="Suraj, Portfolio, Web Developer, Full Stack, Node.js, MongoDB, HTML, CSS, JavaScript">
+  <meta name="author" content="Suraj">
+
+  <!-- 📱 Social Media (Open Graph for LinkedIn, Facebook) -->
+  <meta property="og:title" content="Suraj Portfolio | Full Stack Developer">
+  <meta property="og:description" content="Checkout Suraj's portfolio website with projects, resume, and contact form.">
+  <meta property="og:image" content="https://yourdomain.com/profile-image.jpg"> <!-- apna image URL dalna -->
+  <meta property="og:url" content="https://yourdomain.com">
+
+  <!-- 🐦 Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suraj Portfolio | Full Stack Developer">
+  <meta name="twitter:description" content="Explore Suraj's portfolio website - skills, resume, projects and contact form.">
+  <meta name="twitter:image" content="https://yourdomain.com/profile-image.jpg">
+>
+  <title>Mr.Suraj Kumar</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1 class="logo">Mr.Suraj Kumar </h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkToggle"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Hi, I'm <span>Mr. Suraj Kumar </span></h2>
+    <p>A passionate Web Developer</p>
+    <a href="#contact" class="btn">Hire Me</a>
+    <a href="resume.pdf" download class="btn resume-btn">Download Resume</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a web developer skilled in HTML, CSS, JavaScript, and backend technologies. I love building modern, responsive, and user-friendly websites.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">React</div>
+      <div class="skill-card">Node.js</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>Short description about project 1.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Short description about project 2.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="responseMsg"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name | MR.SURAJ KUMAR </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
